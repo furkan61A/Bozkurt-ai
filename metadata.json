@@ -1,0 +1,6 @@
+{
+  "name": "Bozkurt AI",
+  "description": "Bozkurt AI 2.1: Gelişmiş Türkçe yapay zeka asistanı, şifreli bulut veri analizi, sohbet geçmişi ve gerçek zamanlı raporlama paneli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
